@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What's For Dinner</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-brand">
+      <div class="logo-circle">
+        <i class="fa-solid fa-utensils"></i>
+      </div>
+      <div>
+        <h1>What's For Dinner</h1>
+        <p>Your daily meal inspiration</p>
+      </div>
+    </div>
+
+    <div class="nav-actions">
+      <button type="button" class="icon-btn"><i class="fa-solid fa-bookmark"></i></button>
+      <button type="button" class="icon-btn"><i class="fa-solid fa-clock-rotate-left"></i></button>
+      <button type="button" class="icon-btn"><i class="fa-solid fa-gear"></i></button>
+      <img src="./imegs/avatar-2.jpg" alt="User" class="avatar" />
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="recipe-card">
+      
+      <div class="card-left">
+        <img id="meal-img" src="" alt="Meal Image" />
+
+        <div class="rating-badge">
+          <i class="fa-solid fa-star"></i>
+          <strong id="meal-rating">4.9</strong>
+          <span id="meal-reviews">(187 reviews)</span>
+        </div>
+
+        <div class="stats-box">
+          <div class="stat-item">
+            <i class="fa-solid fa-clock orange-icon"></i>
+            <span>Prep Time</span>
+            <strong id="prep-time">10 min</strong>
+          </div>
+          <div class="stat-item">
+            <i class="fa-solid fa-fire-burner red-icon"></i>
+            <span>Cook Time</span>
+            <strong id="cook-time">15 min</strong>
+          </div>
+          <div class="stat-item">
+            <i class="fa-solid fa-users blue-icon"></i>
+            <span>Servings</span>
+            <strong id="servings">2 people</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-right">
+        <div class="top-row">
+          <div class="tags">
+            <span id="meal-difficulty" class="tag tag-green">Easy</span>
+            <span id="meal-category" class="tag tag-blue">Seafood</span>
+          </div>
+          <div class="card-icons">
+            <button type="button" class="soft-btn"><i class="fa-solid fa-bookmark"></i></button>
+            <button type="button" class="soft-btn"><i class="fa-solid fa-share-nodes"></i></button>
+          </div>
+        </div>
+
+        <h2 id="meal-title">Honey Garlic Salmon</h2>
+        <p id="meal-desc" class="subtitle">Pan-seared salmon with a sweet and savory glaze</p>
+
+        <div id="time-warning" class="warning-box hidden">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <div>
+            <strong>Extended Preparation Time</strong>
+            <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+          </div>
+        </div>
+
+        <div class="tabs">
+          <button type="button" class="tab-btn active" data-tab="ingredients">
+            <i class="fa-solid fa-list-ul"></i> Ingredients
+          </button>
+          <button type="button" class="tab-btn" data-tab="instructions">
+            <i class="fa-solid fa-book-open"></i> Instructions
+          </button>
+          <button type="button" class="tab-btn" data-tab="nutrition">
+            <i class="fa-solid fa-chart-pie"></i> Nutrition
+          </button>
+          <button type="button" class="tab-btn" data-tab="tips">
+            <i class="fa-solid fa-lightbulb"></i> Chef's Tips
+          </button>
+        </div>
+
+        <div id="tab-content" class="tab-content"></div>
+
+        <button type="button" id="random-btn" class="primary-btn">
+          <i class="fa-solid fa-arrows-rotate"></i> Try Another Recipe
+        </button>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
